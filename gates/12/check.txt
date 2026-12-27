@@ -1,0 +1,4 @@
+Three paths, two orders. One row for O2. Check your route below.
+v1 joins A and B, v2 retracts that link. A notice says "A stops".
+Zero-based [0,1) names A. A shared part survives the split. The notice does not name B.
+Try "B stops" at the same offsets. The subject changes. Review 10–11.

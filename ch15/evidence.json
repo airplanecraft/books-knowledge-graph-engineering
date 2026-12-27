@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "view": "buyer",
+  "snippets": [
+    {
+      "doc": "N1",
+      "version": "v1",
+      "start": 0,
+      "end": 37,
+      "text": "Plant A paused production on April 2."
+    }
+  ],
+  "paths": [
+    {
+      "id": "R1",
+      "assertion": "F1",
+      "snippet": 0,
+      "nodes": [
+        "A",
+        "P7",
+        "M1",
+        "O1"
+      ],
+      "edges": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "order": "O1"
+    },
+    {
+      "id": "R2",
+      "assertion": "F2",
+      "snippet": 0,
+      "nodes": [
+        "A",
+        "P7",
+        "M2",
+        "O1"
+      ],
+      "edges": [
+        "E1",
+        "E4",
+        "E5"
+      ],
+      "order": "O1"
+    }
+  ],
+  "orders": [
+    "O1"
+  ]
+}

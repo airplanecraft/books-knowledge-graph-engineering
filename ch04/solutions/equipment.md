@@ -1,0 +1,1 @@
+The two rows are in equipment.csv alongside this file. Hold the proposed calibration. Its subject has recorded class Part and the domain of CALIBRATES requires Technician. The Gauge object meets the range requirement.

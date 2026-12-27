@@ -1,0 +1,10 @@
+Three paths, two orders. One row for O2. Check your route below.
+Recorded 8 April, valid from 2 April. Visible on a 5 April report made on 5 April?
+No. The system had not received the record. A passing shape alone cannot prove a date. Review 7–9.
+Change the report run date to 9 April. Now the record is visible for 5 April.
+
+Second check. A report shows conforms=True for a claim about Shipment92.
+Receipt R91, cited by that claim, names Shipment91. Can the claim pass to identity matching?
+Pause here. Inspect the two IDs before checking the explanation below.
+
+Hold it. The shape requires a reference. Inspecting its target reveals the wrong shipment.

@@ -1,0 +1,11 @@
+@prefix kg: <https://example.org/kg/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+kg:SourceRule a sh:NodeShape ;
+    sh:targetClass kg:Assertion ;
+    sh:property [
+        sh:path prov:wasDerivedFrom ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI
+    ] .

@@ -1,0 +1,9 @@
+version,key,canonical,evidence,decision
+v1,A,F1,REG-R7,anchor
+v1,B,F1,CALL-AB,approve
+v1,C,F1,FORM-BC,approve
+v1,D,F1,REG-R7,approve
+v2,A,F1,REG-R7,retain
+v2,B,F1,CALL-AB,retain
+v2,C,F2,REG-R9,withdraw BC
+v2,D,F1,REG-R7,retain

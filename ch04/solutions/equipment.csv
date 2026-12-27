@@ -1,0 +1,3 @@
+relation,domain,range
+CALIBRATES,Technician,Gauge
+MEASURES,Gauge,Part

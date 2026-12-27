@@ -1,0 +1,1 @@
+Select R2 when replacing R1 in the 12 V socket. Hold the reverse replacement in the 24 V socket. The given approvals cover R2 in both sockets and R1 only at 12 V. Record both the direction and the socket on each approval. A common product label establishes neither approval.

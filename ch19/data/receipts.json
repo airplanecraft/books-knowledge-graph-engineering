@@ -1,0 +1,12 @@
+[
+ ["N7a","N7","Kiln F stopped. Both amber and blue lines are affected.","F","stops","Amber"],
+ ["N7b","N7","Kiln F stopped. Both amber and blue lines are affected.","F","stops","Blue"],
+ ["A4","Bill4","Amber is a component of pump K.","Amber","feeds","K"],
+ ["B4","Bill4","Blue is a component of pump K.","Blue","feeds","K"],
+ ["L1","Ledger","Order O51 for K is open.","K","open","O51"],
+ ["L2","Ledger","Order O63 for K shipped yesterday.","K","shipped","O63"],
+ ["T2","Tender","Supplier V offers Amber and Blue.","V","offers","Amber"],
+ ["T3","Tender","Supplier V offers Amber and Blue.","V","offers","Blue"],
+ ["Q1","Review","V approved for Amber through 30 June.","V","approved","Amber"],
+ ["D1","Dispatch","Unconfirmed caller reports F reopened.","F","unconfirmed","reopened"]
+]

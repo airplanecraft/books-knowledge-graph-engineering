@@ -1,0 +1,10 @@
+@prefix kg: <https://example.org/kg/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kg:Shipment31 a kg:Shipment ;
+    kg:part kg:P7 ;
+    kg:day "2026-04-02"^^xsd:date .
+
+kg:Shipment32 a kg:Shipment ;
+    kg:part kg:P7 ;
+    kg:day "2026-04-05"^^xsd:date .

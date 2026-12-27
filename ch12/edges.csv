@@ -1,0 +1,8 @@
+edge,tail,kind,head
+E1,A,supplies,P7
+E2,P7,component_of,M1
+E3,P7,component_of,M2
+E4,M1,required_by,O1
+E5,M2,required_by,O1
+E6,X,component_of,M2
+E7,Z,required_by,O2

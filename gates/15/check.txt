@@ -1,0 +1,4 @@
+Three paths, two orders. One row for O2. Check your route below.
+v1 reads "A stops", v2 reads "B stops". Same offsets, different version.
+Recheck the document version and rebuild from permitted evidence after revocation.
+An old answer cannot authorize a new read. Review 11.1, 11.4 and 13–14.

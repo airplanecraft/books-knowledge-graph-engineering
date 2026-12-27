@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "relations": {
+    "BUILDS": {
+      "relation": "BUILDS",
+      "domain": "Factory",
+      "range": "Module"
+    },
+    "SIGNS_FOR": {
+      "relation": "SIGNS_FOR",
+      "domain": "LegalEntity",
+      "range": "Module"
+    }
+  },
+  "links": [
+    {
+      "left": "works",
+      "link": "alias",
+      "right": "Factory"
+    },
+    {
+      "left": "AssemblyPlant",
+      "link": "subclass",
+      "right": "Factory"
+    },
+    {
+      "left": "M8",
+      "link": "replaces",
+      "right": "M7"
+    }
+  ]
+}

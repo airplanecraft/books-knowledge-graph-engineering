@@ -1,0 +1,62 @@
+@prefix kg: <https://example.org/kg/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kg:A31 a kg:Assertion ;
+    prov:wasDerivedFrom kg:Dock31 ;
+    prov:wasGeneratedBy kg:Import1 ;
+    kg:dockName "North Bay" ;
+    kg:event kg:Shipment31 ;
+    kg:recorded "2026-04-03"^^xsd:date ;
+    kg:validFrom "2026-04-01"^^xsd:date ;
+    kg:validTo "2026-05-01"^^xsd:date .
+
+kg:A31C a kg:Assertion ;
+    prov:wasDerivedFrom kg:Dock31C ;
+    prov:wasGeneratedBy kg:Import3 ;
+    kg:dockName "East Bay" ;
+    kg:event kg:Shipment31 ;
+    kg:recorded "2026-04-10"^^xsd:date ;
+    kg:validFrom "2026-04-02"^^xsd:date ;
+    kg:validTo "2026-05-01"^^xsd:date .
+
+kg:A32 a kg:Assertion ;
+    prov:wasDerivedFrom kg:Dock32 ;
+    prov:wasGeneratedBy kg:Import2 ;
+    kg:dockName "West Bay" ;
+    kg:event kg:Shipment32 ;
+    kg:recorded "2026-04-06"^^xsd:date ;
+    kg:validFrom "2026-04-01"^^xsd:date ;
+    kg:validTo "2026-05-01"^^xsd:date .
+
+kg:Import1 a prov:Activity ;
+    prov:used kg:Dock31 ;
+    prov:wasAssociatedWith kg:DockDesk .
+
+kg:Import2 a prov:Activity ;
+    prov:used kg:Dock32 ;
+    prov:wasAssociatedWith kg:DockDesk .
+
+kg:Import3 a prov:Activity ;
+    prov:used kg:Dock31C ;
+    prov:wasAssociatedWith kg:DockDesk .
+
+kg:Shipment32 a kg:Shipment ;
+    kg:day "2026-04-05"^^xsd:date ;
+    kg:part kg:P7 .
+
+kg:Dock31 kg:file "ch08/dock.csv" ;
+    kg:line 2 .
+
+kg:Dock31C kg:file "ch08/dock.csv" ;
+    kg:line 4 .
+
+kg:Dock32 kg:file "ch08/dock.csv" ;
+    kg:line 3 .
+
+kg:Shipment31 a kg:Shipment ;
+    kg:day "2026-04-02"^^xsd:date ;
+    kg:part kg:P7 .
+
+kg:DockDesk a prov:Agent .
+

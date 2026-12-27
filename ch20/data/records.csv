@@ -1,0 +1,12 @@
+source,kind,subject,object,cents
+F1,claimant,C7,A1,
+F2,claimant,C7,A2,
+B1,account-use,A1,J9,
+B2,account-use,A2,J9,
+I1,identity,A1,H1,
+I2,identity,A2,H2,
+T1,payout,C7,A1,100
+T2,payout,C7,A2,100
+E1,supports,F1,T1,
+E2,supports,B1,T1,
+E3,supports,F2,T2,

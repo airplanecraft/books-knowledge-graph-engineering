@@ -1,0 +1,3 @@
+question,subject,relation,object
+Where was M7 built?,F2,BUILDS,M7
+Who signed for M7?,L2,SIGNS_FOR,M7

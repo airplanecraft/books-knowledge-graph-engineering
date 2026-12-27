@@ -1,0 +1,4 @@
+left,link,right
+works,alias,Factory
+AssemblyPlant,subclass,Factory
+M8,replaces,M7
